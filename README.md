@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NoGio Browser
 
 NoGio Browser is a simple web browser built using **PyQt5** and **QtWebEngine**. It features a dark mode theme for both the UI and web pages.
@@ -46,3 +47,7 @@ This project is open-source and available under the **MIT License**.
 ---
 Feel free to contribute and improve NoGio Browser! 🚀
 
+=======
+# TubeGlow
+TubeGlow is a stylish video streaming app made with Python and inspired by YouTube. ✨
+>>>>>>> 521cfc99f0eadc6243027b311ad9647d59785bc9
